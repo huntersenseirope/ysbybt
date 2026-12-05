@@ -1,0 +1,37 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+modLoader = "javafml"
+loaderVersion = "[47,)"
+#issueTrackerURL = ""
+license = "MIT"
+
+[[mods]]
+modId = "palasitemclear"
+version = "${version}"
+displayName = "Pala's Item Clear"
+authors = "Palawi"
+description = '''
+Automatically removes dropped items after configurable warnings.
+'''
+displayTest = "IGNORE_SERVER_VERSION"
+#logoFile = ""
+
+[[dependencies.palasitemclear]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.palasitemclear]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.palasitemclear]]
+modId = "architectury"
+mandatory = true
+versionRange = "[9.2.14,)"
+ordering = "AFTER"
+side = "BOTH"
